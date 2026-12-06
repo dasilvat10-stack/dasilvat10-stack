@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Tiago 👋
 
-<!--
-**dasilvat10-stack/dasilvat10-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sales leader in consumer audio who builds with AI. I run a big part of my work and home life on a team of Grok Bots I designed: one main assistant plus specialist bots for finances, travel, fantasy football, sales follow-ups and more, all with human-in-the-loop guardrails.
 
-Here are some ideas to get you started:
+- 🔭 Building: [grok-bot-command-center](https://github.com/dasilvat10-stack/grok-bot-command-center), my personal AI operating system built with Grok
+- 📱 Also built with AI: a field sales territory app (pipeline, Google Sheets sync, installable PWA)
+- 🌱 Next: a home AI server running Home Assistant, and hybrid local plus cloud model routing
+- 💬 Find me on X: [@SilvaStocks](https://x.com/SilvaStocks)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
